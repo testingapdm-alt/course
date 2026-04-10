@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --black: #000000;
+      --white: #ffffff;
+      --border: 2px solid #000000;
+    }
+
+    body {
+      font-family: "Courier New", Courier, monospace;
+      background-color: var(--white);
+      color: var(--black);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER */
+    header {
+      border-bottom: var(--border);
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    header .logo {
+      font-size: 1.25rem;
+      font-weight: bold;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--black);
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover {
+      border-bottom: 2px solid var(--black);
+    }
+
+    /* MAIN */
+    main {
+      flex: 1;
+      padding: 4rem 2rem;
+      max-width: 800px;
+    }
+
+    .intro-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 1.5rem;
+      opacity: 0.5;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 4rem);
+      font-weight: bold;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+    }
+
+    .intro-text {
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 520px;
+      border-left: var(--border);
+      padding-left: 1.5rem;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: var(--border);
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    footer span {
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Your Name</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Work</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="intro-label">— Introduction</p>
+    <h1>Designer &amp;<br>Developer</h1>
+    <p class="intro-text">
+      I build things for the web. Focused on clean interfaces,
+      deliberate design decisions, and work that actually does
+      what it's supposed to.
+    </p>
+  </main>
+
+  <footer>
+    <span>&copy; 2026</span>
+    <span>Available for work</span>
+  </footer>
+
+</body>
+</html>
